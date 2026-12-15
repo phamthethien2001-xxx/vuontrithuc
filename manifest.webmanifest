@@ -1,13 +1,13 @@
 {
  "id": "./",
- "name": "Vườn tri thức",
- "short_name": "Vườn tri thức",
+ "name": "Vườn Tri Thức",
+ "short_name": "Vườn Tri Thức",
  "lang": "vi",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
- "background_color": "#0b4a3b",
- "theme_color": "#0b4a3b",
+ "background_color": "#d9f2e3",
+ "theme_color": "#d9f2e3",
  "icons": [
   {
    "src": "icon-192.png",
